@@ -114,20 +114,20 @@ Get professional-grade product management work from your agent without teaching 
 
 Stop inventing the structure of every PRD, roadmap, and postmortem from scratch. Where `pm-skills` runs the method, this decides what the resulting artifact should actually look like, and defends that shape with research rather than taste.
 
-**What's inside:** 56 template bundles in eleven families, two skills, and an MCP server.
+**What's inside:** 61 template bundles in eleven families, four skills, and an MCP server.
 
 - **A bundle, not a blank file.** Every document type ships five pieces together: the blank shape you fill in, a companion explaining why it is shaped that way, a fast operator card, a fully worked example, and machine-readable metadata an agent can route on.
 - **Sized to your context window.** Every type offers a `lean` variant and most also offer `full`, each with an approximate token count, so an agent pulls the version that fits the job instead of blowing context on a template built for a different scale.
-- **Reachable from any agent.** Two skills fill a template and grade a finished document, and an MCP server lets any MCP-aware agent search the catalog and fetch any of 108 template variants.
+- **Reachable from any agent.** Four skills fill a template and grade a finished document, one pair for product documents and one pair for engineering documents. An MCP server lets any MCP-aware agent search the catalog and fetch any template variant.
 - **Cited, and gated on staying that way.** Shapes are argued from primary sources, and CI enforces the claims: bundle completeness, link health, research logs, manifest freshness, and even the repo's own self-reported counts.
 
 **Recent releases:**
 
-- [v0.26.0](https://github.com/product-on-purpose/product-lifecycle-templates/releases/tag/v0.26.0) (Nov 2026): A platform and device support matrix arrives as the 56th bundle. It records which browsers and devices a product supports, at what grade, and which ones the team tests.
-- [v0.25.0](https://github.com/product-on-purpose/product-lifecycle-templates/releases/tag/v0.25.0) (Nov 2026): A requirements traceability matrix arrives as the 55th bundle. It links each requirement to the tests that verify it, and its guide starts with who should not keep one.
-- [v0.24.0](https://github.com/product-on-purpose/product-lifecycle-templates/releases/tag/v0.24.0) (Oct 2026): Two one-page canvases arrive as the 53rd and 54th bundles. The Lean UX Canvas frames one initiative, and the Lean Canvas states a whole product's business model as beliefs to test.
+- [v0.30.0](https://github.com/product-on-purpose/product-lifecycle-templates/releases/tag/v0.30.0) (Dec 2026): Two Strategyzer canvases arrive as the 60th and 61st bundles. The Business Model Canvas describes how a running business earns from value, and the Value Proposition Canvas maps one segment's jobs, pains, and gains against an offer.
+- [v0.29.0](https://github.com/product-on-purpose/product-lifecycle-templates/releases/tag/v0.29.0) (Nov 2026): The library now ships four skills instead of two, one fill-and-grade pair for product documents and one for engineering documents. Any of the four still handles every document type, and the split leaves room for new types.
+- [v0.28.1](https://github.com/product-on-purpose/product-lifecycle-templates/releases/tag/v0.28.1) (Nov 2026): A request worded as "competitive analysis" now loads the skills. Before this patch, neither skill description named that document type, so the request missed both.
 
-**Status:** the repository calls itself experimental. All 56 bundles are marked beta, and the project claims none of them is proven. You can also clone the repository, add it with `npx skills add product-on-purpose/product-lifecycle-templates`, or [read every bundle online](https://product-on-purpose.github.io/product-lifecycle-templates/).
+**Status:** the repository calls itself experimental. All 61 bundles are marked beta, and the project claims none of them is proven. You can also clone the repository, add it with `npx skills add product-on-purpose/product-lifecycle-templates`, or [read every bundle online](https://product-on-purpose.github.io/product-lifecycle-templates/).
 
 <div align="right"><a href="#readme-top">Back to top ↑</a></div>
 
@@ -149,7 +149,7 @@ For anyone who wants an agent to reason, review, or write with a method rather t
 
 Stop letting your agent improvise its reasoning on hard problems. This library is a toolbox of decision-making moves that your agent actually executes, each one graded so you know how far to trust it.
 
-**What's inside:** 63 frameworks, 4 meta-tools, 9 recipes, and 3 subagents.
+**What's inside:** 66 frameworks, 4 meta-tools, 9 recipes, and 3 subagents.
 
 - **Agents reason better with a method.** Canonical thinking tools (premortems, first principles, parallel-perspective review) packaged so an agent runs the actual move, not a vague impression of it.
 - **Honest about the evidence.** Every skill carries a transparent grade, from replicated research down to practitioner heuristic, so you know how far to trust it. No laundered statistics.
@@ -158,11 +158,11 @@ Stop letting your agent improvise its reasoning on hard problems. This library i
 
 **Recent releases:**
 
+- [v0.23.0](https://github.com/product-on-purpose/thinking-framework-skills/releases/tag/v0.23.0) (Nov 2026): Three new skills ship: a causal adjustment check, objectives-first alternative generation, and draft-blind claim verification. The catalog reaches 66 frameworks, and routing scored 396 of 396 with no false fires.
+- [v0.22.0](https://github.com/product-on-purpose/thinking-framework-skills/releases/tag/v0.22.0) (Nov 2026): The research subagent can now read source pages instead of search text alone. Two more methods are admitted to the catalog as documentation only, with no skill planned.
 - [v0.21.0](https://github.com/product-on-purpose/thinking-framework-skills/releases/tag/v0.21.0) (Nov 2026): The routing eval now makes its agents read the whole catalog, and routing scored 376 of 376 with no false fires. The catalog also fixes 26 answer-key entries. Routing for users does not change.
-- [v0.20.0](https://github.com/product-on-purpose/thinking-framework-skills/releases/tag/v0.20.0) (Nov 2026): The trust page corrects three claims about its skill-selection eval. An experiment to shorten skill descriptions failed a threshold set in advance, so it did not ship.
-- [v0.19.0](https://github.com/product-on-purpose/thinking-framework-skills/releases/tag/v0.19.0) (Oct 2026): Six skills gain an optional step, and the belief-update routine now asks you to record your confidence before new evidence arrives. Four skills also hand set-aside material to a fresh context.
 
-**Status:** actively released, with three minor releases since mid-October. Other agents can use `npx skills add product-on-purpose/thinking-framework-skills`, and the subagents run in Claude Code only. It grades Advanced (Gold) under the agent-skills-toolkit Standard.
+**Status:** actively released, with five minor releases since mid-October. Other agents can use `npx skills add product-on-purpose/thinking-framework-skills`, and the subagents run in Claude Code only. It grades Advanced (Gold) under the agent-skills-toolkit Standard.
 
 ---
 
@@ -178,7 +178,7 @@ Stop letting your agent improvise its reasoning on hard problems. This library i
 
 Ask a general-purpose model to critique your work, and you get fluent, confident, forgettable commentary. These skills answer to a published rubric instead, and report how often they actually catch what is there.
 
-**What's inside:** 7 skills, 1 reviewer subagent, 120 criteria, and a scorecard from 851 recorded runs.
+**What's inside:** 7 skills, 1 reviewer subagent, 125 criteria, and a scorecard from 1,477 recorded runs.
 
 - **Every finding cites a source.** Each skill operationalizes a published external standard (WCAG 2.2, Nielsen's heuristics, Diataxis, the Toulmin model, the Federal Plain Language Guidelines), so every defect it raises carries a permanent criterion ID you can look up and argue with.
 - **Findings are records, not prose.** Output conforms to a frozen JSON Schema, so a critique can be diffed, filtered, tracked across revisions, or handed to another tool rather than read once and lost.
@@ -186,11 +186,11 @@ Ask a general-purpose model to critique your work, and you get fluent, confident
 
 **Recent releases:**
 
+- [v0.3.1](https://github.com/product-on-purpose/critique-skills/releases/tag/v0.3.1) (Nov 2026): Skills no longer crash on Windows when a finding quotes a non-Latin-1 character, and contract documents saved as UTF-16 now read correctly. Large documents check in seconds instead of minutes.
+- [v0.3.0](https://github.com/product-on-purpose/critique-skills/releases/tag/v0.3.0) (Nov 2026): A new `critique-revision-loop` workflow runs a critique, records your accept or reject choices, checks whether to stop, and writes a revision brief. The accessibility skill now checks 27 of WCAG 2.2's 55 A and AA criteria.
 - [v0.2.0](https://github.com/product-on-purpose/critique-skills/releases/tag/v0.2.0) (Oct 2026): A seventh skill, `critique-forms`, reviews HTML forms for how easy they are to fill in, especially on a phone. A documentation site now shows every skill, criterion, and measured result.
-- [v0.1.6](https://github.com/product-on-purpose/critique-skills/releases/tag/v0.1.6) (Aug 2026): A critique that could hang while searching your drives for its own scripts now finishes. Every published score also shows its run-to-run spread.
-- [v0.1.5](https://github.com/product-on-purpose/critique-skills/releases/tag/v0.1.5) (Aug 2026): A script that ships with each skill now does the final tally and refuses to return an invalid report. On a small model, usable reports rose from 2 in 7 runs to 3 in 4.
 
-**Status:** the repository calls itself pre-release, and its latest release shipped in October. The current benchmark does not reproduce the original Sonnet figures, and the project says so beside them. It grades Convergent (Silver) under the agent-skills-toolkit Standard.
+**Status:** the repository calls itself pre-release, and its latest release shipped in November. The current benchmark does not reproduce the original Sonnet figures, and the project says so beside them. It grades Convergent (Silver) under the agent-skills-toolkit Standard.
 
 ---
 
@@ -277,9 +277,9 @@ Add one marketplace, and every Product on Purpose plugin becomes a one-line inst
 
 **Recent catalog changes:**
 
-- [Nov 13, 2026](https://github.com/product-on-purpose/agent-plugins/blob/main/CHANGELOG.md#11220---2026-11-13): [product-lifecycle-templates](https://github.com/product-on-purpose/product-lifecycle-templates) moved to a release with a new platform and device support matrix bundle, its 56th.
-- [Nov 7, 2026](https://github.com/product-on-purpose/agent-plugins/blob/main/CHANGELOG.md#11210---2026-11-07): [thinking-framework-skills](https://github.com/product-on-purpose/thinking-framework-skills) moved to a release whose routing eval reads the whole catalog. It adds no skills.
-- [Nov 7, 2026](https://github.com/product-on-purpose/agent-plugins/blob/main/CHANGELOG.md#11200---2026-11-07): [product-lifecycle-templates](https://github.com/product-on-purpose/product-lifecycle-templates) moved to a release with a new requirements traceability matrix bundle, its 55th.
+- [Dec 3, 2026](https://github.com/product-on-purpose/agent-plugins/blob/main/CHANGELOG.md#11320---2026-12-03): [product-lifecycle-templates](https://github.com/product-on-purpose/product-lifecycle-templates) moved to a release with two new canvas bundles, its 60th and 61st.
+- [Nov 30, 2026](https://github.com/product-on-purpose/agent-plugins/blob/main/CHANGELOG.md#11310---2026-11-30): [critique-skills](https://github.com/product-on-purpose/critique-skills) moved to a patch release that fixes Windows crashes and slow checks on large documents.
+- [Nov 30, 2026](https://github.com/product-on-purpose/agent-plugins/blob/main/CHANGELOG.md#11300---2026-11-30): [thinking-framework-skills](https://github.com/product-on-purpose/thinking-framework-skills) moved to a release with three new skills, bringing the catalog to 66 frameworks.
 
 **Status:** live, and all six listed plugins install now. You add the marketplace by its repository path, and you install each plugin by the marketplace name, `@product-on-purpose`.
 
