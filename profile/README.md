@@ -85,7 +85,7 @@ For product managers, and for the agents doing product work alongside them. New 
 
 Get professional-grade product management work from your agent without teaching it the method first. It hands your agent a curated set of best-practice product workflows to run on demand, end to end.
 
-**What's inside:** 68 skills, 6 sub-agents, 12 workflows, and 203 sample outputs.
+**What's inside:** 68 skills, 6 sub-agents, 12 workflows, and 205 sample outputs.
 
 - **Stop prompting PM work from scratch.** Each skill is a best-practice workflow (PRDs, hypotheses, user stories, sprint facilitation) that you invoke by name instead of re-explaining the method every time.
 - **Covers the whole lifecycle.** From Foundation Sprint and Design Sprint at the fuzzy front end through discovery, delivery, and iteration, with sub-agents and workflow orchestrators that chain skills into full routines.
@@ -94,9 +94,9 @@ Get professional-grade product management work from your agent without teaching 
 
 **Recent releases:**
 
+- [v2.36.0](https://github.com/product-on-purpose/pm-skills/releases/tag/v2.36.0) (Dec 2026): Links in the release ZIP now open the published docs site. Three skills ship a JSON Schema for their output, and a new lint script checks a saved artifact against it. Three outside contributors added work.
 - [v2.35.0](https://github.com/product-on-purpose/pm-skills/releases/tag/v2.35.0) (Oct 2026): A pilot found that none of three skills beat a plain model with no skill, so the planned headline was dropped. The release fixes 41 broken reference links, and two templates now match their skills.
 - [v2.34.0](https://github.com/product-on-purpose/pm-skills/releases/tag/v2.34.0) (Oct 2026): Two planned AI skills lost a test against an analyst with no skill, so neither shipped. What survived went into `deliver-prd`, and samples now mark invented figures as fictional.
-- [v2.33.0](https://github.com/product-on-purpose/pm-skills/releases/tag/v2.33.0) (Aug 2026): PRDs, ADRs, and instrumentation specs gain sections for AI features, covering model behavior, evaluation, trace privacy, and model choice. Three user-reported fixes also landed, including prioritization that fits small teams.
 
 **Status:** actively released, with two minor releases in October. Beyond Claude Code, it installs into Cursor, Copilot, Cline, and other agents with `npx skills add product-on-purpose/pm-skills`.
 
@@ -158,9 +158,9 @@ Stop letting your agent improvise its reasoning on hard problems. This library i
 
 **Recent releases:**
 
+- [v0.24.0](https://github.com/product-on-purpose/thinking-framework-skills/releases/tag/v0.24.0) (Dec 2026): Nine more researched methods get documentation pages, and four skills gain small procedure steps. A stuck two-option choice now prompts whether neither option is right. One uncited statistic was removed.
 - [v0.23.0](https://github.com/product-on-purpose/thinking-framework-skills/releases/tag/v0.23.0) (Nov 2026): Three new skills ship: a causal adjustment check, objectives-first alternative generation, and draft-blind claim verification. The catalog reaches 66 frameworks, and routing scored 396 of 396 with no false fires.
-- [v0.22.0](https://github.com/product-on-purpose/thinking-framework-skills/releases/tag/v0.22.0) (Nov 2026): The research subagent can now read source pages instead of search text alone. Two more methods are admitted to the catalog as documentation only, with no skill planned.
-- [v0.21.0](https://github.com/product-on-purpose/thinking-framework-skills/releases/tag/v0.21.0) (Nov 2026): The routing eval now makes its agents read the whole catalog, and routing scored 376 of 376 with no false fires. The catalog also fixes 26 answer-key entries. Routing for users does not change.
+- [v0.22.0](https://github.com/product-on-purpose/thinking-framework-skills/releases/tag/v0.22.0) (Nov 2026): The research subagent can now read source pages instead of search text alone. The five-whys skill now hands branching causes to the issue tree instead of naming a fix.
 
 **Status:** actively released, with five minor releases since mid-October. Other agents can use `npx skills add product-on-purpose/thinking-framework-skills`, and the subagents run in Claude Code only. It grades Advanced (Gold) under the agent-skills-toolkit Standard.
 
@@ -277,9 +277,9 @@ Add one marketplace, and every Product on Purpose plugin becomes a one-line inst
 
 **Recent catalog changes:**
 
+- [Dec 10, 2026](https://github.com/product-on-purpose/agent-plugins/blob/main/CHANGELOG.md#11340---2026-12-10): [pm-skills](https://github.com/product-on-purpose/pm-skills) moved to a release with output schemas for three skills and working links in its release ZIP.
+- [Dec 6, 2026](https://github.com/product-on-purpose/agent-plugins/blob/main/CHANGELOG.md#11330---2026-12-06): [thinking-framework-skills](https://github.com/product-on-purpose/thinking-framework-skills) moved to a release with nine newly documented methods and four updated skills.
 - [Dec 3, 2026](https://github.com/product-on-purpose/agent-plugins/blob/main/CHANGELOG.md#11320---2026-12-03): [product-lifecycle-templates](https://github.com/product-on-purpose/product-lifecycle-templates) moved to a release with two new canvas bundles, its 60th and 61st.
-- [Nov 30, 2026](https://github.com/product-on-purpose/agent-plugins/blob/main/CHANGELOG.md#11310---2026-11-30): [critique-skills](https://github.com/product-on-purpose/critique-skills) moved to a patch release that fixes Windows crashes and slow checks on large documents.
-- [Nov 30, 2026](https://github.com/product-on-purpose/agent-plugins/blob/main/CHANGELOG.md#11300---2026-11-30): [thinking-framework-skills](https://github.com/product-on-purpose/thinking-framework-skills) moved to a release with three new skills, bringing the catalog to 66 frameworks.
 
 **Status:** live, and all six listed plugins install now. You add the marketplace by its repository path, and you install each plugin by the marketplace name, `@product-on-purpose`.
 
