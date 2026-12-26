@@ -57,7 +57,7 @@ Most of these install as Claude Code plugins. Add the marketplace once, then ins
 
 ### Building and distributing skills
 
-- 🤖 **[agent-skills-toolkit](#-agent-skills-toolkit)** · 🟢 Stable · 🚀 Start here<br>A standard and toolkit for grading skill libraries to a Bronze/Silver/Gold bar
+- 🤖 **[agent-skills-toolkit](#-agent-skills-toolkit)** · 🟢 Stable · 🚀 Start here<br>A standard and toolkit for checking skill libraries against core rules for everyone and house rules you choose
 
 - 🧩 **[agent-plugins](#-agent-plugins)** · 🟢 Stable<br>The plugin marketplace to install from
 
@@ -158,11 +158,11 @@ Stop letting your agent improvise its reasoning on hard problems. This library i
 
 **Recent releases:**
 
+- [v0.27.1](https://github.com/product-on-purpose/thinking-framework-skills/releases/tag/v0.27.1) (Dec 2026): Three skills now finish the job or say plainly that a question is outside the library, instead of pointing you to another library. Worked examples in the showcase no longer end with a hand-off elsewhere.
 - [v0.26.0](https://github.com/product-on-purpose/thinking-framework-skills/releases/tag/v0.26.0) (Dec 2026): The docs site now draws all 165 evaluated methods on one evidence map, and every framework page states its limits beside its grade. Two stakeholder-voicing skills now point to `think-problem-restatement`.
 - [v0.25.0](https://github.com/product-on-purpose/thinking-framework-skills/releases/tag/v0.25.0) (Dec 2026): `think-red-team-light` gains an optional list of seven questions that aim its critique at how a conclusion was reached. The trust page now shows a fresh routing run, with 395 of 396 situations routed correctly.
-- [v0.24.0](https://github.com/product-on-purpose/thinking-framework-skills/releases/tag/v0.24.0) (Dec 2026): Nine more researched methods get full documentation pages, and four skills gain small procedure steps. A stuck two-way choice now prompts the question of whether neither option is right.
 
-**Status:** actively released, with five minor releases since mid-October. Other agents can use `npx skills add product-on-purpose/thinking-framework-skills`, and the subagents run in Claude Code only. It grades Advanced (Gold) under the agent-skills-toolkit Standard.
+**Status:** actively released, with many minor releases since late October. Other agents can use `npx skills add product-on-purpose/thinking-framework-skills`, and the subagents run in Claude Code only. It passes the agent-skills-toolkit core rules with 0 errors.
 
 ---
 
@@ -186,11 +186,11 @@ Ask a general-purpose model to critique your work, and you get fluent, confident
 
 **Recent releases:**
 
-- [v0.3.1](https://github.com/product-on-purpose/critique-skills/releases/tag/v0.3.1) (Nov 2026): Skills no longer crash on Windows when a finding quotes a non-Latin-1 character, and contract documents saved as UTF-16 now read correctly. Large documents check in seconds instead of minutes.
-- [v0.3.0](https://github.com/product-on-purpose/critique-skills/releases/tag/v0.3.0) (Nov 2026): A new `critique-revision-loop` workflow runs a critique, records your accept or reject choices, checks whether to stop, and writes a revision brief. The accessibility skill now checks 27 of WCAG 2.2's 55 A and AA criteria.
-- [v0.2.0](https://github.com/product-on-purpose/critique-skills/releases/tag/v0.2.0) (Oct 2026): A seventh skill, `critique-forms`, reviews HTML forms for how easy they are to fill in, especially on a phone. A documentation site now shows every skill, criterion, and measured result.
+- [v0.4.0](https://github.com/product-on-purpose/critique-skills/releases/tag/v0.4.0) (Dec 2026): A failed gate now lists each finding that failed, with its rule, place, evidence, and fix. A dash in a quoted sentence no longer stops a critique.
+- [v0.3.3](https://github.com/product-on-purpose/critique-skills/releases/tag/v0.3.3) (Dec 2026): A critique now keeps room for both scripted and model-judged findings below severity 3. Every skill was measured again, and two results are worth reading before you rely on a skill.
+- [v0.3.2](https://github.com/product-on-purpose/critique-skills/releases/tag/v0.3.2) (Dec 2026): Three scripted checks stop reporting things the document does not hold. Tables and code are no longer graded as prose, and unreadable backgrounds get no contrast verdict.
 
-**Status:** the repository calls itself pre-release, and its latest release shipped in November. The current benchmark does not reproduce the original Sonnet figures, and the project says so beside them. It grades Convergent (Silver) under the agent-skills-toolkit Standard.
+**Status:** the repository calls itself pre-release, and its latest release shipped in December. The current benchmark does not reproduce the original Sonnet figures, and the project says so beside them. It grades Convergent (Silver) under the agent-skills-toolkit Standard.
 
 ---
 
@@ -244,15 +244,15 @@ Find out whether your skill library is actually good, and exactly what to fix ne
 **What's inside:** 27 skills, 7 subagents, and a grader with 35 checks.
 
 - **For people building skills, not just using them.** A toolkit and a normative Standard for authoring skill libraries that work across Claude Code and Codex from a single source.
-- **A quality bar you can climb.** Grades a whole library against a tiered Bronze/Silver/Gold rubric and returns a burndown of exactly what blocks the next tier.
-- **Deterministic, not vibes.** The grader gives the same answer on your laptop and in CI, because no model is involved, and it returns real exit codes. The repo self-validates at Gold in its own CI as the proof.
+- **A quality bar you choose.** Checks a whole library against 13 core rules for every plugin, plus 22 house rules that you switch on by name, and answers in plain words.
+- **Deterministic, not vibes.** The grader gives the same answer on your laptop and in CI, because no model is involved, and it returns real exit codes. The repo checks itself in its own CI as the proof.
 - **Runs wherever you check.** Use it as a plugin, run it once with `npx agent-skills-toolkit`, or add the GitHub Action so every push gets graded.
 
 **Recent releases:**
 
+- [v1.24.0](https://github.com/product-on-purpose/agent-skills-toolkit/releases/tag/v1.24.0) (Dec 2026): A plugin no longer needs a tier. The check runs 13 core rules by default and answers Pass, Pass with warnings, Fail, or Could not run. The other 22 rules are house rules you switch on by name.
 - [v1.23.0](https://github.com/product-on-purpose/agent-skills-toolkit/releases/tag/v1.23.0) (Nov 2026): Evaluation reports gain a health number beside the tier, and every category reads `uncalibrated` for now. A fourth advisory screen looks for substance, and neither addition can change a grade.
 - [v1.22.0](https://github.com/product-on-purpose/agent-skills-toolkit/releases/tag/v1.22.0) (Oct 2026): A new `askit-onboard` skill guides a new adopter from a survey of their plugin to a roadmap. An advisory layer also reports portability, preload, and security notes beside the tier without changing it.
-- [v1.21.0](https://github.com/product-on-purpose/agent-skills-toolkit/releases/tag/v1.21.0) (Oct 2026): `gen-manifest --write` now refuses to drop or replace hand-written manifest fields that `library.json` does not supply. A grade also says when a plugin pins a newer Standard than the toolkit ships.
 
 **Status:** actively released. The npm package and the GitHub Action follow each release directly, and the marketplace pin can trail behind, so compare the badges above.
 
@@ -277,9 +277,9 @@ Add one marketplace, and every Product on Purpose plugin becomes a one-line inst
 
 **Recent catalog changes:**
 
-- [Dec 13, 2026](https://github.com/product-on-purpose/agent-plugins/blob/main/CHANGELOG.md#11360---2026-12-13): [thinking-framework-skills](https://github.com/product-on-purpose/thinking-framework-skills) moved to a release with an evidence map on its docs site and a limits label on every framework page.
-- [Dec 12, 2026](https://github.com/product-on-purpose/agent-plugins/blob/main/CHANGELOG.md#11350---2026-12-12): [thinking-framework-skills](https://github.com/product-on-purpose/thinking-framework-skills) moved to a release with fresh routing results and a seven-question critique list in `think-red-team-light`.
-- [Dec 10, 2026](https://github.com/product-on-purpose/agent-plugins/blob/main/CHANGELOG.md#11340---2026-12-10): [pm-skills](https://github.com/product-on-purpose/pm-skills) moved to a release with output schemas for three skills and working links in its release ZIP.
+- [Dec 25, 2026](https://github.com/product-on-purpose/agent-plugins/blob/main/CHANGELOG.md#11430---2026-12-25): [thinking-framework-skills](https://github.com/product-on-purpose/thinking-framework-skills) moved to a release that drops its Gold label. No skill instructions changed.
+- [Dec 25, 2026](https://github.com/product-on-purpose/agent-plugins/blob/main/CHANGELOG.md#11420---2026-12-25): [agent-skills-toolkit](https://github.com/product-on-purpose/agent-skills-toolkit) moved to a release where a plugin no longer needs a tier and the check runs 13 core rules by default.
+- [Dec 24, 2026](https://github.com/product-on-purpose/agent-plugins/blob/main/CHANGELOG.md#11410---2026-12-24): [thinking-framework-skills](https://github.com/product-on-purpose/thinking-framework-skills) moved to a release where no skill or worked example sends you to another library.
 
 **Status:** live, and all six listed plugins install now. You add the marketplace by its repository path, and you install each plugin by the marketplace name, `@product-on-purpose`.
 
