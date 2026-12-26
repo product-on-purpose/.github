@@ -190,7 +190,7 @@ Ask a general-purpose model to critique your work, and you get fluent, confident
 - [v0.3.3](https://github.com/product-on-purpose/critique-skills/releases/tag/v0.3.3) (Dec 2026): A critique now keeps room for both scripted and model-judged findings below severity 3. Every skill was measured again, and two results are worth reading before you rely on a skill.
 - [v0.3.2](https://github.com/product-on-purpose/critique-skills/releases/tag/v0.3.2) (Dec 2026): Three scripted checks stop reporting things the document does not hold. Tables and code are no longer graded as prose, and unreadable backgrounds get no contrast verdict.
 
-**Status:** the repository calls itself pre-release, and its latest release shipped in December. The current benchmark does not reproduce the original Sonnet figures, and the project says so beside them. It grades Convergent (Silver) under the agent-skills-toolkit Standard.
+**Status:** the repository calls itself pre-release, and its latest release shipped in December. The current benchmark does not reproduce the original Sonnet figures, and the project says so beside them. It passes the agent-skills-toolkit core rules with 0 errors.
 
 ---
 
